@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Sky Window 1.0.0](https://github.com/kasuken/vscode-skywindow/releases/tag/v1.0.0) in [kasuken/vscode-skywindow](https://github.com/kasuken/vscode-skywindow)
-2. 🎉 Merged PR [#167](https://github.com/kasuken/Relio/pull/167) in [kasuken/Relio](https://github.com/kasuken/Relio)
-3. 🎉 Merged PR [#366](https://github.com/kasuken/Brainy/pull/366) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-4. 🎉 Merged PR [#123](https://github.com/kasuken/LearnStack/pull/123) in [kasuken/LearnStack](https://github.com/kasuken/LearnStack)
-5. 💪 Opened PR [#167](https://github.com/kasuken/Relio/pull/167) in [kasuken/Relio](https://github.com/kasuken/Relio)
+1. 🎉 Merged PR [#367](https://github.com/kasuken/Brainy/pull/367) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+2. 💪 Opened PR [#367](https://github.com/kasuken/Brainy/pull/367) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+3. 🚀 Published release [Sky Window 1.0.0](https://github.com/kasuken/vscode-skywindow/releases/tag/v1.0.0) in [kasuken/vscode-skywindow](https://github.com/kasuken/vscode-skywindow)
+4. 🎉 Merged PR [#167](https://github.com/kasuken/Relio/pull/167) in [kasuken/Relio](https://github.com/kasuken/Relio)
+5. 🎉 Merged PR [#366](https://github.com/kasuken/Brainy/pull/366) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
