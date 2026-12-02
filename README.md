@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#279](https://github.com/kasuken/Brainy/pull/279) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-2. 🎉 Merged PR [#289](https://github.com/kasuken/Brainy/pull/289) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-3. 🎉 Merged PR [#364](https://github.com/kasuken/Brainy/pull/364) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-4. 🎉 Merged PR [#290](https://github.com/kasuken/Brainy/pull/290) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-5. 🎉 Merged PR [#278](https://github.com/kasuken/Brainy/pull/278) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+1. ❌ Closed PR [#365](https://github.com/kasuken/Brainy/pull/365) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+2. ❌ Closed PR [#280](https://github.com/kasuken/Brainy/pull/280) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+3. 🚀 Published release [v8.3.4](https://github.com/kasuken/Brainy/releases/tag/v8.3.4) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+4. 🎉 Merged PR [#279](https://github.com/kasuken/Brainy/pull/279) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+5. 🎉 Merged PR [#289](https://github.com/kasuken/Brainy/pull/289) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
