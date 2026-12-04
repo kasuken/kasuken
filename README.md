@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [CueSill v0.5.3](https://github.com/kasuken/cuesill/releases/tag/v0.5.3) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
-2. 🚀 Published release [CueSill v0.5.2](https://github.com/kasuken/cuesill/releases/tag/v0.5.2) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
-3. 🚀 Published release [CueSill v0.5.1](https://github.com/kasuken/cuesill/releases/tag/v0.5.1) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
-4. 🚀 Published release [CueSill v0.5.0](https://github.com/kasuken/cuesill/releases/tag/v0.5.0) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
-5. 🚀 Published release [CueSill 0.4.0](https://github.com/kasuken/cuesill/releases/tag/v0.4.0) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
+1. 🚀 Published release [CueSill v0.6.0](https://github.com/kasuken/cuesill/releases/tag/v0.6.0) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
+2. 🚀 Published release [CueSill v0.5.3](https://github.com/kasuken/cuesill/releases/tag/v0.5.3) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
+3. 🚀 Published release [CueSill v0.5.2](https://github.com/kasuken/cuesill/releases/tag/v0.5.2) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
+4. 🚀 Published release [CueSill v0.5.1](https://github.com/kasuken/cuesill/releases/tag/v0.5.1) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
+5. 🚀 Published release [CueSill v0.5.0](https://github.com/kasuken/cuesill/releases/tag/v0.5.0) in [kasuken/cuesill](https://github.com/kasuken/cuesill)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
