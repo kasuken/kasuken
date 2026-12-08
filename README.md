@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.17.0](https://github.com/kasuken/vscode-taskdeck/releases/tag/v0.17.0) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
-2. 🔒 Closed issue [#13](https://github.com/kasuken/vscode-taskdeck/issues/13) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
-3. 🔒 Closed issue [#7](https://github.com/kasuken/vscode-taskdeck/issues/7) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
-4. 🔒 Closed issue [#9](https://github.com/kasuken/vscode-taskdeck/issues/9) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
-5. 🔒 Closed issue [#8](https://github.com/kasuken/vscode-taskdeck/issues/8) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
+1. ❌ Closed PR [#4](https://github.com/kasuken/Placify/pull/4) in [kasuken/Placify](https://github.com/kasuken/Placify)
+2. ❌ Closed PR [#3](https://github.com/kasuken/Placify/pull/3) in [kasuken/Placify](https://github.com/kasuken/Placify)
+3. ❌ Closed PR [#2](https://github.com/kasuken/Placify/pull/2) in [kasuken/Placify](https://github.com/kasuken/Placify)
+4. 🔒 Closed issue [#1](https://github.com/kasuken/Placify/issues/1) in [kasuken/Placify](https://github.com/kasuken/Placify)
+5. 🚀 Published release [v0.17.0](https://github.com/kasuken/vscode-taskdeck/releases/tag/v0.17.0) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
