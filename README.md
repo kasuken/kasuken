@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#171](https://github.com/kasuken/AutoCast/issues/171) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
-2. ❗ Opened issue [#168](https://github.com/kasuken/AutoCast/issues/168) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
-3. ❗ Opened issue [#167](https://github.com/kasuken/AutoCast/issues/167) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
-4. ❗ Opened issue [#163](https://github.com/kasuken/AutoCast/issues/163) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
-5. ❗ Opened issue [#164](https://github.com/kasuken/AutoCast/issues/164) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
+1. 🚀 Published release [v0.17.0](https://github.com/kasuken/vscode-taskdeck/releases/tag/v0.17.0) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
+2. 🔒 Closed issue [#13](https://github.com/kasuken/vscode-taskdeck/issues/13) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
+3. 🔒 Closed issue [#7](https://github.com/kasuken/vscode-taskdeck/issues/7) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
+4. 🔒 Closed issue [#9](https://github.com/kasuken/vscode-taskdeck/issues/9) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
+5. 🔒 Closed issue [#8](https://github.com/kasuken/vscode-taskdeck/issues/8) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
