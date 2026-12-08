@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#19](https://github.com/kasuken/DevGearBox/issues/19) in [kasuken/DevGearBox](https://github.com/kasuken/DevGearBox)
-2. 🎉 Merged PR [#20](https://github.com/kasuken/DevGearBox/pull/20) in [kasuken/DevGearBox](https://github.com/kasuken/DevGearBox)
-3. ℹ️ Assigned PR [#20](https://github.com/kasuken/DevGearBox/pull/20) in [kasuken/DevGearBox](https://github.com/kasuken/DevGearBox)
-4. ℹ️ Assigned PR [#20](https://github.com/kasuken/DevGearBox/pull/20) in [kasuken/DevGearBox](https://github.com/kasuken/DevGearBox)
-5. 💪 Opened PR [#20](https://github.com/kasuken/DevGearBox/pull/20) in [kasuken/DevGearBox](https://github.com/kasuken/DevGearBox)
+1. ❗ Opened issue [#171](https://github.com/kasuken/AutoCast/issues/171) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
+2. ❗ Opened issue [#168](https://github.com/kasuken/AutoCast/issues/168) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
+3. ❗ Opened issue [#167](https://github.com/kasuken/AutoCast/issues/167) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
+4. ❗ Opened issue [#163](https://github.com/kasuken/AutoCast/issues/163) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
+5. ❗ Opened issue [#164](https://github.com/kasuken/AutoCast/issues/164) in [kasuken/AutoCast](https://github.com/kasuken/AutoCast)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
