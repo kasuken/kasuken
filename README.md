@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#146](https://github.com/kasuken/Relio/pull/146#issuecomment-7535161820) in [kasuken/Relio](https://github.com/kasuken/Relio)
-2. 🗣 Commented on [#35](https://github.com/kasuken/MoneyBrain/pull/35#issuecomment-7535161384) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-3. 🗣 Commented on [#34](https://github.com/kasuken/MoneyBrain/pull/34#issuecomment-7535160936) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-4. ❌ Closed PR [#370](https://github.com/kasuken/Brainy/pull/370) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-5. ℹ️ Assigned PR [#124](https://github.com/kasuken/LearnStack/pull/124) in [kasuken/LearnStack](https://github.com/kasuken/LearnStack)
+1. ❌ Closed PR [#169](https://github.com/kasuken/Relio/pull/169) in [kasuken/Relio](https://github.com/kasuken/Relio)
+2. 🗣 Commented on [#169](https://github.com/kasuken/Relio/pull/169#issuecomment-7538845437) in [kasuken/Relio](https://github.com/kasuken/Relio)
+3. 💪 Opened PR [#169](https://github.com/kasuken/Relio/pull/169) in [kasuken/Relio](https://github.com/kasuken/Relio)
+4. 🗣 Commented on [#168](https://github.com/kasuken/Relio/pull/168#issuecomment-7538638324) in [kasuken/Relio](https://github.com/kasuken/Relio)
+5. ❌ Closed PR [#168](https://github.com/kasuken/Relio/pull/168) in [kasuken/Relio](https://github.com/kasuken/Relio)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
