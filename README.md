@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#170](https://github.com/kasuken/Relio/pull/170) in [kasuken/Relio](https://github.com/kasuken/Relio)
-2. 💪 Opened PR [#170](https://github.com/kasuken/Relio/pull/170) in [kasuken/Relio](https://github.com/kasuken/Relio)
-3. ❌ Closed PR [#169](https://github.com/kasuken/Relio/pull/169) in [kasuken/Relio](https://github.com/kasuken/Relio)
-4. 🗣 Commented on [#169](https://github.com/kasuken/Relio/pull/169#issuecomment-7538845437) in [kasuken/Relio](https://github.com/kasuken/Relio)
-5. 💪 Opened PR [#169](https://github.com/kasuken/Relio/pull/169) in [kasuken/Relio](https://github.com/kasuken/Relio)
+1. ❌ Closed PR [#35](https://github.com/kasuken/MoneyBrain/pull/35) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+2. ❌ Closed PR [#34](https://github.com/kasuken/MoneyBrain/pull/34) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+3. 🎉 Merged PR [#36](https://github.com/kasuken/MoneyBrain/pull/36) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+4. 💪 Opened PR [#36](https://github.com/kasuken/MoneyBrain/pull/36) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+5. 🗣 Commented on [#146](https://github.com/kasuken/Relio/pull/146#issuecomment-7546159591) in [kasuken/Relio](https://github.com/kasuken/Relio)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
