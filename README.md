@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#4](https://github.com/kasuken/Placify/pull/4) in [kasuken/Placify](https://github.com/kasuken/Placify)
-2. ❌ Closed PR [#3](https://github.com/kasuken/Placify/pull/3) in [kasuken/Placify](https://github.com/kasuken/Placify)
-3. ❌ Closed PR [#2](https://github.com/kasuken/Placify/pull/2) in [kasuken/Placify](https://github.com/kasuken/Placify)
-4. 🔒 Closed issue [#1](https://github.com/kasuken/Placify/issues/1) in [kasuken/Placify](https://github.com/kasuken/Placify)
-5. 🚀 Published release [v0.17.0](https://github.com/kasuken/vscode-taskdeck/releases/tag/v0.17.0) in [kasuken/vscode-taskdeck](https://github.com/kasuken/vscode-taskdeck)
+1. 🗣 Commented on [#146](https://github.com/kasuken/Relio/pull/146#issuecomment-7535161820) in [kasuken/Relio](https://github.com/kasuken/Relio)
+2. 🗣 Commented on [#35](https://github.com/kasuken/MoneyBrain/pull/35#issuecomment-7535161384) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+3. 🗣 Commented on [#34](https://github.com/kasuken/MoneyBrain/pull/34#issuecomment-7535160936) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+4. ❌ Closed PR [#370](https://github.com/kasuken/Brainy/pull/370) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+5. ℹ️ Assigned PR [#124](https://github.com/kasuken/LearnStack/pull/124) in [kasuken/LearnStack](https://github.com/kasuken/LearnStack)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
