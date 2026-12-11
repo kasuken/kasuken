@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [PrintDeck v0.1.0 - Local workshop preview](https://github.com/kasuken/PrintDeck/releases/tag/v0.1.0) in [kasuken/PrintDeck](https://github.com/kasuken/PrintDeck)
-2. ❌ Closed PR [#35](https://github.com/kasuken/MoneyBrain/pull/35) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-3. ❌ Closed PR [#34](https://github.com/kasuken/MoneyBrain/pull/34) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-4. 🎉 Merged PR [#36](https://github.com/kasuken/MoneyBrain/pull/36) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-5. 💪 Opened PR [#36](https://github.com/kasuken/MoneyBrain/pull/36) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+1. 🚀 Published release [ShipIt 3.0.3](https://github.com/kasuken/vscode-shipit/releases/tag/v3.0.3) in [kasuken/vscode-shipit](https://github.com/kasuken/vscode-shipit)
+2. 🚀 Published release [PrintDeck v0.1.0 - Local workshop preview](https://github.com/kasuken/PrintDeck/releases/tag/v0.1.0) in [kasuken/PrintDeck](https://github.com/kasuken/PrintDeck)
+3. ❌ Closed PR [#35](https://github.com/kasuken/MoneyBrain/pull/35) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+4. ❌ Closed PR [#34](https://github.com/kasuken/MoneyBrain/pull/34) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+5. 🎉 Merged PR [#36](https://github.com/kasuken/MoneyBrain/pull/36) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
