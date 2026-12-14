@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [PrintDeck v0.2.0 - Studio helper and expanded telemetry](https://github.com/kasuken/PrintDeck/releases/tag/v0.2.0) in [kasuken/PrintDeck](https://github.com/kasuken/PrintDeck)
-2. 🚀 Published release [ShipIt 3.0.3](https://github.com/kasuken/vscode-shipit/releases/tag/v3.0.3) in [kasuken/vscode-shipit](https://github.com/kasuken/vscode-shipit)
-3. 🚀 Published release [PrintDeck v0.1.0 - Local workshop preview](https://github.com/kasuken/PrintDeck/releases/tag/v0.1.0) in [kasuken/PrintDeck](https://github.com/kasuken/PrintDeck)
-4. ❌ Closed PR [#35](https://github.com/kasuken/MoneyBrain/pull/35) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-5. ❌ Closed PR [#34](https://github.com/kasuken/MoneyBrain/pull/34) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+1. 🚀 Published release [DeskWeave 0.6.0](https://github.com/kasuken/DeskWeave/releases/tag/v0.6.0) in [kasuken/DeskWeave](https://github.com/kasuken/DeskWeave)
+2. 🚀 Published release [PrintDeck v0.2.0 - Studio helper and expanded telemetry](https://github.com/kasuken/PrintDeck/releases/tag/v0.2.0) in [kasuken/PrintDeck](https://github.com/kasuken/PrintDeck)
+3. 🚀 Published release [ShipIt 3.0.3](https://github.com/kasuken/vscode-shipit/releases/tag/v3.0.3) in [kasuken/vscode-shipit](https://github.com/kasuken/vscode-shipit)
+4. 🚀 Published release [PrintDeck v0.1.0 - Local workshop preview](https://github.com/kasuken/PrintDeck/releases/tag/v0.1.0) in [kasuken/PrintDeck](https://github.com/kasuken/PrintDeck)
+5. ❌ Closed PR [#35](https://github.com/kasuken/MoneyBrain/pull/35) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
