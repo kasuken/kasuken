@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [DeskWeave 0.6.1](https://github.com/kasuken/DeskWeave/releases/tag/v0.6.1) in [kasuken/DeskWeave](https://github.com/kasuken/DeskWeave)
-2. ❗ Opened issue [#60](https://github.com/kasuken/website/issues/60) in [kasuken/website](https://github.com/kasuken/website)
-3. ❗ Opened issue [#56](https://github.com/kasuken/website/issues/56) in [kasuken/website](https://github.com/kasuken/website)
-4. ❗ Opened issue [#58](https://github.com/kasuken/website/issues/58) in [kasuken/website](https://github.com/kasuken/website)
-5. ❗ Opened issue [#49](https://github.com/kasuken/website/issues/49) in [kasuken/website](https://github.com/kasuken/website)
+1. 🗣 Commented on [#60](https://github.com/kasuken/website/issues/60#issuecomment-7824398382) in [kasuken/website](https://github.com/kasuken/website)
+2. 🔒 Closed issue [#60](https://github.com/kasuken/website/issues/60) in [kasuken/website](https://github.com/kasuken/website)
+3. 🔒 Closed issue [#59](https://github.com/kasuken/website/issues/59) in [kasuken/website](https://github.com/kasuken/website)
+4. 🗣 Commented on [#59](https://github.com/kasuken/website/issues/59#issuecomment-7824397200) in [kasuken/website](https://github.com/kasuken/website)
+5. 🗣 Commented on [#58](https://github.com/kasuken/website/issues/58#issuecomment-7824395984) in [kasuken/website](https://github.com/kasuken/website)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
