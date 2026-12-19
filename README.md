@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#60](https://github.com/kasuken/website/issues/60#issuecomment-7824398382) in [kasuken/website](https://github.com/kasuken/website)
-2. 🔒 Closed issue [#60](https://github.com/kasuken/website/issues/60) in [kasuken/website](https://github.com/kasuken/website)
-3. 🔒 Closed issue [#59](https://github.com/kasuken/website/issues/59) in [kasuken/website](https://github.com/kasuken/website)
-4. 🗣 Commented on [#59](https://github.com/kasuken/website/issues/59#issuecomment-7824397200) in [kasuken/website](https://github.com/kasuken/website)
-5. 🗣 Commented on [#58](https://github.com/kasuken/website/issues/58#issuecomment-7824395984) in [kasuken/website](https://github.com/kasuken/website)
+1. 🔒 Closed issue [#28](https://github.com/kasuken/website/issues/28) in [kasuken/website](https://github.com/kasuken/website)
+2. 🗣 Commented on [#28](https://github.com/kasuken/website/issues/28#issuecomment-7856695991) in [kasuken/website](https://github.com/kasuken/website)
+3. 🔒 Closed issue [#30](https://github.com/kasuken/website/issues/30) in [kasuken/website](https://github.com/kasuken/website)
+4. 🗣 Commented on [#30](https://github.com/kasuken/website/issues/30#issuecomment-7856693373) in [kasuken/website](https://github.com/kasuken/website)
+5. 🔒 Closed issue [#29](https://github.com/kasuken/website/issues/29) in [kasuken/website](https://github.com/kasuken/website)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
