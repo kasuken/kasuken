@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#39](https://github.com/kasuken/MoneyBrain/pull/39) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-2. 💪 Opened PR [#39](https://github.com/kasuken/MoneyBrain/pull/39) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-3. 🎉 Merged PR [#38](https://github.com/kasuken/MoneyBrain/pull/38) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-4. 💪 Opened PR [#38](https://github.com/kasuken/MoneyBrain/pull/38) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-5. 🎉 Merged PR [#37](https://github.com/kasuken/MoneyBrain/pull/37) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+1. 🎉 Merged PR [#41](https://github.com/kasuken/MoneyBrain/pull/41) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+2. 💪 Opened PR [#41](https://github.com/kasuken/MoneyBrain/pull/41) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+3. 🎉 Merged PR [#40](https://github.com/kasuken/MoneyBrain/pull/40) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+4. 💪 Opened PR [#40](https://github.com/kasuken/MoneyBrain/pull/40) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+5. 🎉 Merged PR [#39](https://github.com/kasuken/MoneyBrain/pull/39) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
