@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#62](https://github.com/kasuken/website/pull/62) in [kasuken/website](https://github.com/kasuken/website)
-2. 💪 Opened PR [#62](https://github.com/kasuken/website/pull/62) in [kasuken/website](https://github.com/kasuken/website)
-3. 🎉 Merged PR [#41](https://github.com/kasuken/MoneyBrain/pull/41) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-4. 💪 Opened PR [#41](https://github.com/kasuken/MoneyBrain/pull/41) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
-5. 🎉 Merged PR [#40](https://github.com/kasuken/MoneyBrain/pull/40) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+1. 🚀 Published release [DeskWeave 0.7.1](https://github.com/kasuken/DeskWeave/releases/tag/v0.7.1) in [kasuken/DeskWeave](https://github.com/kasuken/DeskWeave)
+2. 🚀 Published release [DeskWeave 0.7.0](https://github.com/kasuken/DeskWeave/releases/tag/v0.7.0) in [kasuken/DeskWeave](https://github.com/kasuken/DeskWeave)
+3. 🎉 Merged PR [#62](https://github.com/kasuken/website/pull/62) in [kasuken/website](https://github.com/kasuken/website)
+4. 💪 Opened PR [#62](https://github.com/kasuken/website/pull/62) in [kasuken/website](https://github.com/kasuken/website)
+5. 🎉 Merged PR [#41](https://github.com/kasuken/MoneyBrain/pull/41) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
