@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [DeskWeave 0.7.1](https://github.com/kasuken/DeskWeave/releases/tag/v0.7.1) in [kasuken/DeskWeave](https://github.com/kasuken/DeskWeave)
-2. 🚀 Published release [DeskWeave 0.7.0](https://github.com/kasuken/DeskWeave/releases/tag/v0.7.0) in [kasuken/DeskWeave](https://github.com/kasuken/DeskWeave)
-3. 🎉 Merged PR [#62](https://github.com/kasuken/website/pull/62) in [kasuken/website](https://github.com/kasuken/website)
-4. 💪 Opened PR [#62](https://github.com/kasuken/website/pull/62) in [kasuken/website](https://github.com/kasuken/website)
-5. 🎉 Merged PR [#41](https://github.com/kasuken/MoneyBrain/pull/41) in [kasuken/MoneyBrain](https://github.com/kasuken/MoneyBrain)
+1. ❌ Closed PR [#171](https://github.com/kasuken/Relio/pull/171) in [kasuken/Relio](https://github.com/kasuken/Relio)
+2. 🗣 Commented on [#171](https://github.com/kasuken/Relio/pull/171#issuecomment-8261526553) in [kasuken/Relio](https://github.com/kasuken/Relio)
+3. ❌ Closed PR [#380](https://github.com/kasuken/Brainy/pull/380) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+4. 🗣 Commented on [#380](https://github.com/kasuken/Brainy/pull/380#issuecomment-8261519429) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
+5. ❌ Closed PR [#109](https://github.com/kasuken/Needly/pull/109) in [kasuken/Needly](https://github.com/kasuken/Needly)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
