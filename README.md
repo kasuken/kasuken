@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#171](https://github.com/kasuken/Relio/pull/171) in [kasuken/Relio](https://github.com/kasuken/Relio)
-2. 🗣 Commented on [#171](https://github.com/kasuken/Relio/pull/171#issuecomment-8261526553) in [kasuken/Relio](https://github.com/kasuken/Relio)
-3. ❌ Closed PR [#380](https://github.com/kasuken/Brainy/pull/380) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-4. 🗣 Commented on [#380](https://github.com/kasuken/Brainy/pull/380#issuecomment-8261519429) in [kasuken/Brainy](https://github.com/kasuken/Brainy)
-5. ❌ Closed PR [#109](https://github.com/kasuken/Needly/pull/109) in [kasuken/Needly](https://github.com/kasuken/Needly)
+1. ℹ️ Labeled issue [#24](https://github.com/orsetto-ai/orsetto/issues/24) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+2. ℹ️ Labeled issue [#24](https://github.com/orsetto-ai/orsetto/issues/24) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+3. ❗ Opened issue [#24](https://github.com/orsetto-ai/orsetto/issues/24) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+4. ℹ️ Labeled issue [#23](https://github.com/orsetto-ai/orsetto/issues/23) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+5. ℹ️ Labeled issue [#23](https://github.com/orsetto-ai/orsetto/issues/23) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
