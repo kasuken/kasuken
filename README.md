@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#35](https://github.com/orsetto-ai/orsetto/issues/35#issuecomment-8294566685) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-2. 🗣 Commented on [#33](https://github.com/orsetto-ai/orsetto/issues/33#issuecomment-8294553624) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-3. 🗣 Commented on [#35](https://github.com/orsetto-ai/orsetto/issues/35#issuecomment-8294543219) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-4. 🗣 Commented on [#28](https://github.com/orsetto-ai/orsetto/issues/28#issuecomment-8294267426) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-5. 🗣 Commented on [#33](https://github.com/orsetto-ai/orsetto/issues/33#issuecomment-8294254710) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+1. ℹ️ Unlabeled PR [#93](https://github.com/orsetto-ai/orsetto/pull/93) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+2. ℹ️ Labeled PR [#93](https://github.com/orsetto-ai/orsetto/pull/93) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+3. ℹ️ Unlabeled PR [#93](https://github.com/orsetto-ai/orsetto/pull/93) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+4. ℹ️ Labeled PR [#93](https://github.com/orsetto-ai/orsetto/pull/93) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+5. 🗣 Commented on [#28](https://github.com/orsetto-ai/orsetto/issues/28#issuecomment-8303834545) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
