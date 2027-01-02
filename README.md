@@ -170,11 +170,11 @@ GitHub is the industry-standard tool for collaborating on and sharing code. It�
 ## ⚡ Recent Activities
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#24](https://github.com/orsetto-ai/orsetto/issues/24) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-2. ℹ️ Labeled issue [#24](https://github.com/orsetto-ai/orsetto/issues/24) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-3. ❗ Opened issue [#24](https://github.com/orsetto-ai/orsetto/issues/24) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-4. ℹ️ Labeled issue [#23](https://github.com/orsetto-ai/orsetto/issues/23) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
-5. ℹ️ Labeled issue [#23](https://github.com/orsetto-ai/orsetto/issues/23) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+1. 🗣 Commented on [#35](https://github.com/orsetto-ai/orsetto/issues/35#issuecomment-8294566685) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+2. 🗣 Commented on [#33](https://github.com/orsetto-ai/orsetto/issues/33#issuecomment-8294553624) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+3. 🗣 Commented on [#35](https://github.com/orsetto-ai/orsetto/issues/35#issuecomment-8294543219) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+4. 🗣 Commented on [#28](https://github.com/orsetto-ai/orsetto/issues/28#issuecomment-8294267426) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
+5. 🗣 Commented on [#33](https://github.com/orsetto-ai/orsetto/issues/33#issuecomment-8294254710) in [orsetto-ai/orsetto](https://github.com/orsetto-ai/orsetto)
 <!--END_SECTION:activity-->
 
 ## 💰You can help me by donating
